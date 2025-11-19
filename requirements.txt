@@ -1,0 +1,6 @@
+langchain==0.1.0
+chromadb==0.4.22
+sentence-transformers==2.5.1
+transformers==4.36.2
+torch
+ollama
